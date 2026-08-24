@@ -1,14 +1,14 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "PENGUINPOST — 느린 만남의 지도",
+  title: "PENGUINPOST — 남극에서 키우는 느린 만남",
   description:
-    "실제 지도 위를 천천히 걷는 펭귄에게 한 줄을 맡겨보세요. 만남은 우연히, 소통은 오래.",
+    "남극 킹조지섬에서 나의 펭귄을 걷게 하고, 우연한 만남과 한 줄의 릴레이를 키워보세요.",
   manifest: "/manifest.webmanifest",
   metadataBase: new URL("https://slow-penguin.gyeummryeong.chatgpt.site"),
   openGraph: {
-    title: "PENGUINPOST — 느린 만남의 지도",
-    description: "Meet slow. Leave a note.",
+    title: "PENGUINPOST — 남극에서 키우는 느린 만남",
+    description: "Walk your penguin. Leave a note. Meet slowly.",
     type: "website",
     images: [
       {
@@ -21,8 +21,8 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "PENGUINPOST — 느린 만남의 지도",
-    description: "Meet slow. Leave a note.",
+    title: "PENGUINPOST — 남극에서 키우는 느린 만남",
+    description: "Walk your penguin. Leave a note. Meet slowly.",
     images: ["/og.png"],
   },
   icons: { icon: "/penguin-realistic.png" },

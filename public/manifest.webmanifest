@@ -1,0 +1,18 @@
+{
+  "name": "PENGUINPOST — 느린 만남의 지도",
+  "short_name": "PENGUINPOST",
+  "description": "실제 지도 위를 천천히 걷는 펭귄에게 한 줄을 맡겨보세요.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f6f3",
+  "theme_color": "#143f47",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "/penguin-realistic.png",
+      "sizes": "384x576",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

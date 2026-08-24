@@ -10,7 +10,7 @@
 - `오늘의 릴레이`, 3일 streak, 친구 초대 문장 복사 등 느린 소통 장치
 - Instagram Story/Reddit 공유를 염두에 둔 공유 카드와 `#slowpenguin` 루프
 - PWA manifest/service worker와 Capacitor Android 래퍼 설정
-- GPT 이미지 생성으로 만든 투명 펭귄 마스코트와 OG 공유 카드
+- GPT 이미지 생성으로 만든 실사풍 펭귄 컷아웃·남극 현장 사진·OG 공유 카드
 
 ## 실행
 
@@ -43,7 +43,8 @@ npm run mobile:open      # Android Studio 열기
 ## 지도와 이미지
 
 - 지도 타일: OpenStreetMap 타일 서버를 사용하며 앱 화면에 attribution을 표시합니다.
-- `public/penguin-avatar.png`: GPT 이미지 생성으로 만든 투명 배경 마스코트
+- `public/penguin-realistic.png`: GPT 이미지 생성으로 만든 실사풍 투명 펭귄 컷아웃
+- `public/antarctica-penguin-hero.png`: 남극 해빙 위를 걷는 실사풍 현장 사진
 - `public/og.png`: GPT 이미지 생성으로 만든 16:9 소셜 공유 카드
 
 ## 다음 제품 단계

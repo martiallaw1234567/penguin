@@ -1,4 +1,6 @@
+import "ol/ol.css";
 import "./globals.css";
+import "./polar-map.css";
 
 export const metadata = {
   title: "PENGUINPOST — 남극에서 키우는 느린 만남",

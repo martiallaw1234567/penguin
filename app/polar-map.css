@@ -1,0 +1,27 @@
+.map-card {
+  background: radial-gradient(circle at center, #d9eeef 0, #9bc5cc 62%, #173f4b 100%);
+  border-color: #c7dfe0;
+  box-shadow: 0 18px 50px rgba(28, 75, 75, 0.12);
+}
+
+.real-map {
+  filter: none;
+}
+
+.real-map .ol-viewport {
+  background: transparent;
+}
+
+.real-map .ol-layer {
+  filter: saturate(0.68) contrast(1.04) brightness(1.04);
+}
+
+.penguin-marker-shell,
+.beacon-shell {
+  margin: 0;
+  padding: 0;
+}
+
+.penguin-marker-shell {
+  cursor: pointer;
+}
